@@ -1,0 +1,15 @@
+config/includes.chroot/etc/
+config/includes.chroot/usr/local/share/ca-certificates
+config/archives
+config/includes.chroot/etc/modules-load.d
+config/includes.chroot/etc/sysctl.d
+config/includes.binary/live
+config/includes.binary/isolinux
+config/includes.chroot/etc/network/interfaces.d
+config/includes.chroot/etc/systemd/network/
+config/includes.chroot/etc/systemd/system
+config/includes.chroot/etc/kubernetes/manifests
+config/includes.chroot/opt/manifests
+config/includes.chroot/usr/local/bin
+config/hooks/chroot
+config/includes.chroot/usr/lib/systemd/system

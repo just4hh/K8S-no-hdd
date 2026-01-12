@@ -1,0 +1,16 @@
+apt-transport-https
+ca-certificates
+curl
+#openssh-server
+cri-o
+#containerd
+kubelet
+kubeadm
+kubectl
+ifupdown
+live-config
+udev
+attr
+#auditd
+user-setup
+sudo

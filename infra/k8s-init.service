@@ -1,0 +1,13 @@
+[Unit]
+Description=Initialize Kubernetes Cluster
+After=network.target containerd.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/k8s-init.sh
+RemainAfterExit=yes
+### added
+Restart=no
+###
+[Install]
+WantedBy=multi-user.target

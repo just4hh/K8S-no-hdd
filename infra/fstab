@@ -1,0 +1,8 @@
+# <file system> <mount point>   <type>  <options>        <dump> <pass>
+udev /dev udev defaults,size=64M 0 0
+tmpfs /run tmpfs defaults,size=64M 0 0
+#tmpfs /run tmpfs nodev,nosuid,size=1%,mode=755 0 0
+tmpfs /run/live/overlay tmpfs defaults,size=5120M 0 0
+overlay / overlay rw,defaults,size=5120M 0 0
+tmpfs /dev/shm tmpfs defaults,size=256M 0 0
+tmpfs /tmp tmpfs size=512M,nodev,nosuid 0 0

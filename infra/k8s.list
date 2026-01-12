@@ -1,0 +1,2 @@
+deb [trusted=yes] http://repo.local:8081/repository/k8s-deb/ /
+deb [trusted=yes] http://repo.local:8081/repository/cri-o/ /
